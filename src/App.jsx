@@ -13,7 +13,6 @@ import ThemeAndVideoContext from './context/ThemeAndVideoContext'
 
 import './App.css'
 
-
 class App extends Component {
   state = {
     savedVideos: [],
